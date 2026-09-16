@@ -581,7 +581,7 @@
       </h3>
 
       <p class="objective">
-        Motivated English Communication student and experienced educator with over four years of onsite and online teaching experience, seeking a six-month internship (Jan-May 2027) in an international school. I genuinely enjoy working with students, supporting their learning, and creating positive learning experiences. Skilled in teaching support, student engagement, English communication, content creation, social media management, digital marketing, and multimedia production, with strong interpersonal, creative, organizational, and teamwork skills.
+        Motivated English Communication student and experienced educator with over four years of onsite and online teaching experience, seeking a five-month internship (Jan-May 2027) in an international school. I genuinely enjoy working with students, supporting their learning, and creating positive learning experiences. Skilled in teaching support, student engagement, English communication, content creation, social media management, digital marketing, and multimedia production, with strong interpersonal, creative, organizational, and teamwork skills.
       </p>
 
 
