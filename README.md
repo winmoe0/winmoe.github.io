@@ -355,7 +355,7 @@
 
     <div class="header-text">
       <h1>Win Moe</h1>
-      <h3>English Teacher</h3>
+      <h3>English Communications Student| Internship Candidate</h3>
     </div>
 
   </header>
@@ -581,15 +581,7 @@
       </h3>
 
       <p class="objective">
-        Motivated and compassionate English educator with over four years
-        of teaching experience in both onsite and online settings.
-        Experienced in student-centered instruction, lesson planning,
-        classroom management, assessment, and digital learning.
-        Committed to creating inclusive and engaging learning environments
-        that help students develop English proficiency, confidence, and
-        critical thinking skills. Passionate about continuous professional
-        development and contributing positively to students' academic and
-        personal growth.
+        Motivated English Communication student and experienced educator with over four years of onsite and online teaching experience, seeking a six-month internship (Jan-May 2027) in an international school. I genuinely enjoy working with students, supporting their learning, and creating positive learning experiences. Skilled in teaching support, student engagement, English communication, content creation, social media management, digital marketing, and multimedia production, with strong interpersonal, creative, organizational, and teamwork skills.
       </p>
 
 
@@ -730,8 +722,8 @@
         </h4>
 
         <div class="card-meta">
-          National University of Zoland, Myanmar |
-          Completed July 2026
+          National University of Zoland, Myanmar | 
+          2025-2026
         </div>
 
       </div>
